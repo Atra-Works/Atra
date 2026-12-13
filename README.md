@@ -20,34 +20,30 @@
 </h3>
 
 <p align="center">
-  <img src="docs/assets/readme-hero.png" width="960" alt="Atra の Work ボード画面">
+  <img src="docs/assets/readme-projects.png" width="960" alt="Atra の Projects 画面：左で Claude Code CLI、右で Mermaid の図入り Markdown ノート">
 </p>
 
 ## 機能
 
-<table>
-  <tr>
-    <td width="50%" valign="middle">
-      <h3>Work ボード</h3>
-      進行中の仕事を「対応が必要」「レビュー中」「進行中」「ブロック中」で一覧できます。各カードには、根拠になったシグナル（Slack・Gmail・カレンダーなど）が付いています。
-    </td>
-    <td width="50%"><img src="docs/assets/readme-hero.png" width="100%" alt="Work ボード"></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
-      <h3>Inbox で判断する</h3>
-      新しいシグナルごとに、既存の Work の更新か、新しい Work か、矛盾かを Atra が提案します。採用するかどうかはあなたが決めます。
-    </td>
-    <td width="50%"><img src="docs/assets/readme-inbox.png" width="100%" alt="Inbox 画面"></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
-      <h3>Projects — Claude Code とセッションノート</h3>
-      プロジェクトごとに Claude Code / Codex を CLI のまま起動して管理できます。右側のセッションノートは Markdown エディタで、図や画像を貼りながら方針や TODO を残せます（デスクトップ版・macOS）。
-    </td>
-    <td width="50%"><img src="docs/assets/readme-projects.png" width="100%" alt="Projects 画面：左で Claude Code CLI、右で画像入りの Markdown ノート"></td>
-  </tr>
-</table>
+### Projects — Claude Code とセッションノート
+
+プロジェクトごとに Claude Code / Codex を CLI のまま起動して管理できます。右側のセッションノートは Markdown エディタで、Mermaid の図や画像を貼りながら方針や TODO を残せます（デスクトップ版・macOS）。上の画面がその例です。
+
+### Work ボード
+
+進行中の仕事を「対応が必要」「レビュー中」「進行中」「ブロック中」で一覧できます。各カードには、根拠になったシグナル（Slack・Gmail・カレンダーなど）が付いています。
+
+<p align="center">
+  <img src="docs/assets/readme-hero.png" width="100%" alt="Work ボード">
+</p>
+
+### Inbox で判断する
+
+新しいシグナルごとに、既存の Work の更新か、新しい Work か、矛盾かを Atra が提案します。採用するかどうかはあなたが決めます。
+
+<p align="center">
+  <img src="docs/assets/readme-inbox.png" width="100%" alt="Inbox 画面">
+</p>
 
 **ほかにも:**
 
