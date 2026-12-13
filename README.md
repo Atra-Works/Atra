@@ -10,7 +10,7 @@
 
 <p align="center"><sub><b>日本語</b> · <a href="README.en.md">English</a></sub></p>
 
-<h2 align="center">散らばった仕事のシグナルを、ひとつの「Work」に。</h2>
+<h2 align="center">あらゆる仕事のシグナルを、人とAgentsが協働する「Work」へ。</h2>
 
 <p align="center">
   Slack・Gmail・Google カレンダー・GitHub などに散らばった連絡や変更を集め、<br>
