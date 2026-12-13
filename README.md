@@ -15,9 +15,24 @@
   関係するシグナルを「Work」単位にまとめます。どう扱うかの最終判断は、いつもあなたが行います。
 </p>
 
-<h3 align="center">
-  <ins><a href="#インストール">Atra をダウンロード</a></ins>
-</h3>
+<h3 align="center">Atra をダウンロード</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/Atra-Works/atra-release/releases/latest/download/Atra-0.1.0-arm64-unsigned.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/os/apple-white.svg"><img src="docs/assets/os/apple-black.svg" width="56" alt="macOS"></picture></a><br>
+      <b>macOS</b><br>
+      <a href="https://github.com/Atra-Works/atra-release/releases/latest/download/Atra-0.1.0-arm64-unsigned.dmg">Apple Silicon（.dmg）</a><br>
+      <a href="https://github.com/Atra-Works/atra-release/releases/latest/download/Atra-0.1.0-x64-unsigned.dmg">Intel（.dmg）</a>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/Atra-Works/atra-release/releases/latest/download/Atra-0.1.0-x64-unsigned.exe"><img src="docs/assets/os/windows.svg" width="56" alt="Windows"></a><br>
+      <b>Windows</b><br>
+      <a href="https://github.com/Atra-Works/atra-release/releases/latest/download/Atra-0.1.0-x64-unsigned.exe">x64（.exe）</a><br>
+      &nbsp;
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="docs/assets/readme-projects.png" width="960" alt="Atra の Projects 画面：左で Claude Code CLI、右で Mermaid の図入り Markdown ノート">
@@ -29,12 +44,28 @@
 
 プロジェクトごとに Claude Code / Codex を CLI のまま起動して管理できます。右側のセッションノートは Markdown エディタで、Mermaid の図や画像を貼りながら方針や TODO を残せます（デスクトップ版・macOS）。上の画面がその例です。
 
-### Work ボード
+### Board ビュー
 
 進行中の仕事を「対応が必要」「レビュー中」「進行中」「ブロック中」で一覧できます。各カードには、根拠になったシグナル（Slack・Gmail・カレンダーなど）が付いています。
 
 <p align="center">
   <img src="docs/assets/readme-hero.png" width="100%" alt="Work ボード">
+</p>
+
+### List ビュー
+
+同じ Work を、ステータスごとの一覧で素早く見渡せます。カードを開かなくても、シグナルの出どころと最終更新が一行で分かります。
+
+<p align="center">
+  <img src="docs/assets/readme-list.png" width="100%" alt="List ビュー">
+</p>
+
+### Calendar ビュー
+
+Work ごとに、シグナルが届いた期間をカレンダー上の帯で表示します。日・平日・週・月で切り替えられます。
+
+<p align="center">
+  <img src="docs/assets/readme-calendar.png" width="100%" alt="Calendar ビュー（平日）">
 </p>
 
 ### Inbox で判断する
