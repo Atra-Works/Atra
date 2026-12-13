@@ -50,4 +50,4 @@ Atra(デスクトップ版および関連ファイル。以下「本ソフトウ
 
 ## 9. 連絡先
 
-GitHub アカウント: https://github.com/haya10hikawa-hub (Atra-Works/atra-release の Issue でも受け付けます)
+GitHub アカウント: https://github.com/haya10hikawa-hub (Atra-Works/Atra の Issue でも受け付けます)
