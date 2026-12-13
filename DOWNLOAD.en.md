@@ -9,15 +9,15 @@
 <table align="center">
   <tr>
     <td align="center" width="220">
-      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-arm64-unsigned.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/os/apple-white.svg"><img src="docs/assets/os/apple-black.svg" width="56" alt="macOS"></picture></a><br>
+      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-arm64-unsigned.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/os/apple-white.svg"><img src="docs/assets/os/apple-black.svg" width="56" alt="macOS"></picture></a><br>
       <b>macOS</b><br>
-      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-arm64-unsigned.dmg">Apple Silicon (.dmg)</a><br>
-      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-x64-unsigned.dmg">Intel (.dmg)</a>
+      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-arm64-unsigned.dmg">Apple Silicon (.dmg)</a><br>
+      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-x64-unsigned.dmg">Intel (.dmg)</a>
     </td>
     <td align="center" width="220">
-      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-x64-unsigned.exe"><img src="docs/assets/os/windows.svg" width="56" alt="Windows"></a><br>
+      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-x64-unsigned.exe"><img src="docs/assets/os/windows.svg" width="56" alt="Windows"></a><br>
       <b>Windows</b><br>
-      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-x64-unsigned.exe">x64 (.exe)</a><br>
+      <a href="https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-x64-unsigned.exe">x64 (.exe)</a><br>
       &nbsp;
     </td>
   </tr>
@@ -27,9 +27,9 @@
 
 ### Desktop — macOS and Windows
 
-- macOS (Apple Silicon): [Atra-0.1.0-arm64-unsigned.dmg](https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-arm64-unsigned.dmg)
-- macOS (Intel): [Atra-0.1.0-x64-unsigned.dmg](https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-x64-unsigned.dmg)
-- Windows (x64): [Atra-0.1.0-x64-unsigned.exe](https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.0-x64-unsigned.exe)
+- macOS (Apple Silicon): [Atra-0.1.1-arm64-unsigned.dmg](https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-arm64-unsigned.dmg)
+- macOS (Intel): [Atra-0.1.1-x64-unsigned.dmg](https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-x64-unsigned.dmg)
+- Windows (x64): [Atra-0.1.1-x64-unsigned.exe](https://github.com/Atra-Works/Atra/releases/latest/download/Atra-0.1.1-x64-unsigned.exe)
 - [All releases](https://github.com/Atra-Works/Atra/releases)
 
 > [!IMPORTANT]
