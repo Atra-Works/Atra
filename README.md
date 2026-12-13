@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey" alt="Platform: macOS | Windows">
 </p>
 
+<p align="center"><sub><b>日本語</b> · <a href="README.en.md">English</a></sub></p>
+
 <h2 align="center">散らばった仕事のシグナルを、ひとつの「Work」に。</h2>
 
 <p align="center">
