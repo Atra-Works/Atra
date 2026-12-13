@@ -40,12 +40,18 @@
     </td>
     <td width="50%"><img src="docs/assets/readme-inbox.png" width="100%" alt="Inbox 画面"></td>
   </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <h3>Projects — Claude Code とセッションノート</h3>
+      プロジェクトごとに Claude Code / Codex を CLI のまま起動して管理できます。右側のセッションノートは Markdown エディタで、図や画像を貼りながら方針や TODO を残せます（デスクトップ版・macOS）。
+    </td>
+    <td width="50%"><img src="docs/assets/readme-projects.png" width="100%" alt="Projects 画面：左で Claude Code CLI、右で画像入りの Markdown ノート"></td>
+  </tr>
 </table>
 
 **ほかにも:**
 
 - **Nango 経由の接続:** Slack・GitHub・Google への接続は Nango で管理します。アプリにパスワードを保存しません。
-- **Projects（デスクトップ版のみ）:** プロジェクトごとに Claude Code / Codex のセッションを管理します（macOS）。
 - **ローカルで処理:** 取得したデータはお使いの端末上で処理します。
 
 ---
