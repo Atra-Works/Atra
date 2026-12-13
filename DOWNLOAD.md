@@ -2,6 +2,8 @@
   <img src="docs/assets/icon.png" width="48" valign="middle" alt="Atra icon">&nbsp;Atra をダウンロード
 </h1>
 
+<p align="center"><sub><b>日本語</b> · <a href="DOWNLOAD.en.md">English</a></sub></p>
+
 <p align="center">お使いの OS のロゴをクリックするとダウンロードが始まります。</p>
 
 <table align="center">
